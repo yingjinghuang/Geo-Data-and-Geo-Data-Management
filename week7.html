@@ -1,1 +1,70 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Week 7 · Geo-Data 2026W</title><link rel="stylesheet" href="style.css"></head><body data-week="7"><aside class="sidebar" id="sidebar"><div class="sidebar-header"><img src="img/uni_logo.png" alt="University of Vienna" class="sidebar-logo"><div class="eyebrow">VU Course</div><h2>Geo-Data and Geo-Data Management</h2><div class="semester">Winter Semester 2026</div></div><nav><div class="nav-title">Overview</div><a class="nav-home" href="index.html">Home</a><div class="nav-title">Lectures &amp; Labs</div><div class="week-nav" id="weekNav"></div></nav></aside><div class="backdrop" id="backdrop"></div><main class="main"><div class="topbar"><button class="icon-btn menu-toggle" id="menuToggle">☰</button><button class="icon-btn" id="themeToggle">☾</button></div><div class="content" id="weekContent"></div></main><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Week 7 of Geo-Data and Geo-Data Management: geodata standards, interoperability, WKT, GeoJSON, GeoTIFF, CRS, metadata, and a documented producer-to-receiver handover.">
+  <title>Week 7: Geodata Standards and Interoperability · Geo-Data 2026W</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-week="7">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <img src="img/uni_logo.png" alt="University of Vienna" class="sidebar-logo">
+      <div class="eyebrow">VU Course</div>
+      <h2>Geo-Data and Geo-Data Management</h2>
+      <div class="semester">Winter Semester 2026</div>
+    </div>
+    <nav>
+      <div class="nav-title">Overview</div>
+      <a class="nav-home" href="index.html">Home</a>
+      <div class="nav-title">Lectures &amp; Labs</div>
+      <div class="week-nav" id="weekNav"></div>
+    </nav>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+  <main class="main">
+    <div class="topbar">
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle colour theme">☾</button>
+    </div>
+    <div class="content">
+      <header class="hero">
+        <h1>Week 7: Geodata Standards and Interoperability</h1>
+        <p>How do shared standards and metadata let a producer and receiver exchange geodata without guessing?</p>
+      </header>
+
+      <h2>Week Content</h2>
+      <p>This week moves from shared geometry and representation rules to dataset-specific metadata, then combines both in a short producer-to-receiver handover.</p>
+      <ul>
+        <li>OGC Simple Features: basic and multipart geometry, and the difference between one multipart feature and several records</li>
+        <li>Well-Known Text (WKT): coordinate grammar, closed polygon rings, and writing/reading geometries with Shapely</li>
+        <li>GeoJSON and GeoTIFF: standard file structures for vector features, raster values, attributes and georeferencing</li>
+        <li>CRS and coordinate-order conventions: why the format or API convention still matters</li>
+        <li>Field and dataset metadata: units, definitions, zero versus missing, time, provenance and licence</li>
+        <li>A documented handover: Structure, Representation, Spatial reference, and Meaning &amp; context</li>
+      </ul>
+
+      <h2>Materials</h2>
+      <a class="resource" href="slides/Week7_Geodata_Standards_Interoperability.pdf">Lecture slides · PDF</a>
+      <a class="resource" href="code/week7/W07_Geodata_Standards_Interoperability_Lab.ipynb">Lab notebook · IPYNB</a>
+
+      <h2>Lab</h2>
+      <p>This week is different from the earlier programming-focused labs. You are <strong>not expected to write new analysis code</strong>. Instead, you will find three real public datasets, run the supplied inspection cells, read the official metadata and decide whether the data can be interpreted without guessing.</p>
+      <p>The notebook gives you each dataset's <strong>official landing page, not a direct download URL</strong>. Locating the requested JSON or CSV resource yourself is part of the exercise. Parts A, B and C are all required complete investigations.</p>
+      <p><strong>Part A — GeoJSON in real data:</strong> use <em>Mistplätze Standorte Wien</em>. Locate the JSON resource, inspect its real <code>FeatureCollection → Feature → properties + geometry</code> structure, identify the feature geometry and spatial-reference evidence, and separate what the file structure tells you from what requires provider metadata.</p>
+      <p><strong>Part B — Units, missing values and field definitions:</strong> use <em>Luftmessnetz — Meteorologie Standorte Wien</em>. Locate the CSV resource, inspect representative fields and use the official definitions to interpret units and special values. In particular, explain why an observed value of <code>0</code> is different from the documented missing code <code>-999</code>.</p>
+      <p><strong>Part C — Field definitions and dataset context:</strong> use the Vienna district population-change dataset. Locate the CSV resource, translate coded fields using the published definitions, then record time coverage, provenance, update frequency and licence. Compare the portal's time information with the <code>REF_YEAR</code> range in the downloaded file.</p>
+
+      <h2>Lab Completion</h2>
+      <div class="callout">
+        <strong>Complete Parts A, B and C.</strong>
+        <p>Run the provided inspection cells so the relevant outputs are visible, and replace every answer placeholder in the notebook. The focus is on finding the correct official resource and interpreting the data and metadata correctly, not on writing new code.</p>
+      </div>
+
+      <footer class="footer">Geo-Data and Geo-Data Management · University of Vienna · 2026W</footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

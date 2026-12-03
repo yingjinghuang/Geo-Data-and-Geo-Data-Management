@@ -5,7 +5,7 @@ const weeks = [
   ['Raster Data: Grids and Georeferencing', 'How do raster grids store geographic information, and how do we locate them on a map?'],
   ['Raster and Vector–Raster Integration', 'How can we join raster tiles, compare matching cells, and relate raster values to points and polygons?'],
   ['Midterm exam', 'Individual mastery of the foundations from Weeks 1–5.'],
-  ['Geodata standards and interoperability', 'How can different systems agree on the structure and meaning of geodata?'],
+  ['Geodata Standards and Interoperability', 'How do shared standards and metadata let a producer and receiver exchange geodata without guessing?'],
   ['File-based geodata storage', 'How should the same logical geodata be packaged for different uses?'],
   ['Geodata Visualization', 'Detailed lecture content and lab materials will be published later.'],
   ['Reproducible geodata management', 'What makes geodata and a geodata workflow trustworthy, traceable and reusable?'],
