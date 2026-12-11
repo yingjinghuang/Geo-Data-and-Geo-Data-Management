@@ -1,1 +1,79 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Week 8 · Geo-Data 2026W</title><link rel="stylesheet" href="style.css"></head><body data-week="8"><aside class="sidebar" id="sidebar"><div class="sidebar-header"><img src="img/uni_logo.png" alt="University of Vienna" class="sidebar-logo"><div class="eyebrow">VU Course</div><h2>Geo-Data and Geo-Data Management</h2><div class="semester">Winter Semester 2026</div></div><nav><div class="nav-title">Overview</div><a class="nav-home" href="index.html">Home</a><div class="nav-title">Lectures &amp; Labs</div><div class="week-nav" id="weekNav"></div></nav></aside><div class="backdrop" id="backdrop"></div><main class="main"><div class="topbar"><button class="icon-btn menu-toggle" id="menuToggle">☰</button><button class="icon-btn" id="themeToggle">☾</button></div><div class="content" id="weekContent"></div></main><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Week 8 of Geo-Data and Geo-Data Management: vector and raster storage formats, a brief introduction to spatial databases, and a team project proposal workshop.">
+  <title>Week 8: Geodata Storage — Files &amp; Databases · Geo-Data 2026W</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-week="8">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <img src="img/uni_logo.png" alt="University of Vienna" class="sidebar-logo">
+      <div class="eyebrow">VU Course</div>
+      <h2>Geo-Data and Geo-Data Management</h2>
+      <div class="semester">Winter Semester 2026</div>
+    </div>
+    <nav>
+      <div class="nav-title">Overview</div>
+      <a class="nav-home" href="index.html">Home</a>
+      <div class="nav-title">Lectures &amp; Labs</div>
+      <div class="week-nav" id="weekNav"></div>
+    </nav>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+  <main class="main">
+    <div class="topbar">
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle colour theme">☾</button>
+    </div>
+    <div class="content">
+      <header class="hero">
+        <h1>Week 8: Geodata Storage — Files &amp; Databases</h1>
+        <p>Compare storage formats for vector and raster data, then develop your final project idea.</p>
+      </header>
+
+      <h2>Week Content</h2>
+      <p>Explore how geodata are stored in files, how software reads them, and how the storage format supports different tasks.</p>
+      <ul>
+        <li>Shapefile: geometry, attributes, indexes, coordinate reference systems and text encoding in companion files</li>
+        <li>GeoJSON: FeatureCollections, properties, geometry and coordinate conventions</li>
+        <li>GeoPackage and GeoParquet: named layers in a SQLite file and column storage for analysis</li>
+        <li>GeoTIFF and Cloud Optimized GeoTIFF (COG): stored blocks, window reads, overviews and access to the required parts of a raster</li>
+        <li>Reading and writing vector files with GeoPandas, and reading raster windows with Rasterio</li>
+        <li>A brief introduction to PostgreSQL and PostGIS: attribute and spatial queries</li>
+      </ul>
+
+      <h2>Materials</h2>
+      <a class="resource" href="slides/Week8_Geodata_Storage.pdf">Lecture slides · PDF</a>
+      <p>This week's practical session is the project proposal workshop. There is no lab notebook.</p>
+
+      <h2>Project Proposal Workshop</h2>
+      <p>Work in <strong>teams of three</strong> to develop a feasible project idea, get feedback and agree your next tasks.</p>
+      <ol>
+        <li><strong>Team discussion — 40 minutes.</strong> Each team writes at least three sticky notes: your core question in one or two sentences, the data and methods you expect to use, and your expected output. Keep the notes clear enough for another team to understand your idea.</li>
+        <li><strong>Peer feedback — 20 minutes.</strong> Put your team's notes together on the wall and read the other teams' ideas. Write questions, suggestions or useful observations on new sticky notes and place them beside the relevant idea.</li>
+        <li><strong>Return and revise — about 30 minutes.</strong> Discuss the feedback, update your idea notes, and agree who will do each next task and when. Continue as needed until the end of class.</li>
+      </ol>
+
+      <h2>After the Workshop</h2>
+      <p>Use your revised notes and the feedback to write <strong>one shared proposal of 1–2 pages per team</strong>. Include a working title and the full names and student IDs of all members, followed by these five sections:</p>
+      <ol>
+        <li>Purpose &amp; idea</li>
+        <li>Data &amp; resources</li>
+        <li>Approach &amp; GeoData work</li>
+        <li>Expected outcome &amp; evidence</li>
+        <li>Feasibility, scope &amp; teamwork</li>
+      </ol>
+      <div class="callout">
+        <strong>Submit your team proposal before the Week 9 class.</strong>
+        <p>The proposal counts for <strong>20% of the course grade</strong>. See the <a href="project-proposal.html">project proposal overview</a>.</p>
+      </div>
+
+      <footer class="footer">Geo-Data and Geo-Data Management · University of Vienna · 2026W</footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

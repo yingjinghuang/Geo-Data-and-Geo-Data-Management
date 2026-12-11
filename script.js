@@ -6,7 +6,7 @@ const weeks = [
   ['Raster and Vector–Raster Integration', 'How can we join raster tiles, compare matching cells, and relate raster values to points and polygons?'],
   ['Midterm exam', 'Individual mastery of the foundations from Weeks 1–5.'],
   ['Geodata Standards and Interoperability', 'How do shared standards and metadata let a producer and receiver exchange geodata without guessing?'],
-  ['File-based geodata storage', 'How should the same logical geodata be packaged for different uses?'],
+  ['Geodata Storage — Files & Databases', 'Compare vector and raster storage formats, then develop your final project idea in a team workshop.'],
   ['Geodata Visualization', 'Detailed lecture content and lab materials will be published later.'],
   ['Reproducible geodata management', 'What makes geodata and a geodata workflow trustworthy, traceable and reusable?'],
   ['Final Project Presentations', 'How can a team communicate and defend a coherent GeoData project?']
